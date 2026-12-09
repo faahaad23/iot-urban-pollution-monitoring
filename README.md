@@ -40,21 +40,25 @@ The exact board, wiring, sensor breakout versions, and calibration procedure sho
 ```text
 iot-urban-pollution-monitoring/
 ├── README.md
-├── requirements.txt
-├── .gitignore
-├── air_pol.py                 # Earlier classification experiment
-├── app.py                     # Earlier model-training experiment
-├── fahad.py                   # Original serial CSV collector
-├── fahad.csv                  # Small sample capture
-├── fahhhhhhhhhhad.ino         # Arduino sensor firmware
-├── iot_pol_data.csv           # Dataset used in the classification experiment
-├── iot_pollution_12hr.csv.csv  # Time-series dataset
-├── docs/
-│   └── PROJECT_DOCUMENTATION.md
-└── src/
-    ├── collect_serial_data.py
-    └── analyze_data.py
+├── air_pol.py
+├── app.py
+├── fahad.csv
+├── fahad.py
+├── fahhhhhhhhhhad.ino
+├── iot_pol_data.csv
+├── iot_pollution_12hr.csv.csv
+├── iot-pollution-monitoring-demo.mp4
+└── demo/
+    └── README.md
 ```
+
+## Prototype demonstration
+
+A video walkthrough of the prototype is available here:
+
+[**Watch the IoT Urban Pollution Monitoring demo (MP4)**](iot-pollution-monitoring-demo.mp4)
+
+The `demo/` folder contains notes about the demonstration. The MP4 remains in the repository root; the demo documentation links to it.
 
 ## Getting started
 
